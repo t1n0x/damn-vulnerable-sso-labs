@@ -109,8 +109,11 @@
 
 
  1. Клонировать репозиторий
+
+```bash
 git clone https://github.com/<your-username>/damn-vulnerable-sso-labs.git
 cd damn-vulnerable-sso-labs
+```
 
  2. Настроить параметры в deploy.sh
     $EDITOR deploy.sh
