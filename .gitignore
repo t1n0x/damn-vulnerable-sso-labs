@@ -1,0 +1,20 @@
+# Секреты и сгенерированные файлы
+certs/
+deploy-secrets.txt
+monitoring-app/client_secrets.json
+
+# Сгенерированные конфиги
+docker-compose-kk.yml
+docker-compose-services.yml
+gitlab.rb
+nginx.conf
+openssl.cnf
+
+# Тома Docker
+gitlab_data/
+postgres_data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
