@@ -19,8 +19,6 @@
 - [Архитектура](#-архитектура)
 - [Требования](#-требования)
 - [Быстрый старт](#-быстрый-старт)
-- [Воспроизведение уязвимости](#-воспроизведение-уязвимости)
-- [Корневая причина](#-корневая-причина)
 - [Меры защиты](#-меры-защиты)
 - [Структура репозитория](#-структура-репозитория)
 - [Код приложения monitoring-app](#-код-приложения-monitoring-app)
@@ -107,28 +105,32 @@
 
 ## 🚀 Быстрый старт
 
-TL;DR — если вы уже знакомы с Keycloak и GitLab и хотите побыстрее:
+если вы уже знакомы с Keycloak и GitLab и хотите побыстрее:
 
-```bash
-# 1. Клонировать репозиторий
+
+ 1. Клонировать репозиторий
 git clone https://github.com/<your-username>/damn-vulnerable-sso-labs.git
 cd damn-vulnerable-sso-labs
 
-# 2. Настроить параметры в deploy.sh
-$EDITOR deploy.sh
-#   MAIN_DOMAIN="tinoxinfra.ru"
-#   MAPPING_IP="192.168.0.109"
-#   USE_HOST_GATEWAY="true"
+ 2. Настроить параметры в deploy.sh
+    $EDITOR deploy.sh
+    MAIN_DOMAIN="tinoxinfra.ru"
+    MAPPING_IP="192.168.0.109"
+    USE_HOST_GATEWAY="true"
 
-# 3. Запустить
+ 3. Запустить
+
+```bash
 chmod +x deploy.sh && ./deploy.sh
+```
 
-# 4. Добавить строки в /etc/hosts (скрипт их напечатает в конце)
-# 5. Создать realm, клиентов, пользователя и OTP в Keycloak (см. Шаги 2–3)
-# 6. Перезапустить приложения, чтобы подхватили секреты:
-docker compose -f docker-compose-services.yml restart gitlab monitoring-app
+ 4. Добавить строки в /etc/hosts (скрипт их напечатает в конце)
+ 5. Создать realm, клиентов, пользователя и OTP в Keycloak (см. Шаги 2–3)
+ 6. Перезапустить приложения, чтобы подхватили секреты:
 
-# 7. Проверить (см. Шаг 5 и раздел «Воспроизведение уязвимости»)
+```bash
+    docker compose -f docker-compose-services.yml restart gitlab monitoring-app
+```
 
 ## 📚 Ссылки
 
