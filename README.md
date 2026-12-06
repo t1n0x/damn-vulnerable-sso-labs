@@ -116,11 +116,13 @@ cd damn-vulnerable-sso-labs
 ```
 
  2. Настроить параметры в deploy.sh
+
+```sh
     $EDITOR deploy.sh
     MAIN_DOMAIN="tinoxinfra.ru"
     MAPPING_IP="192.168.0.109"
     USE_HOST_GATEWAY="true"
-
+```
  3. Запустить
 
 ```bash
